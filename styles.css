@@ -1,0 +1,164 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f9fafc;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #ddd;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #22c55e, #4ade80);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #333;
+}
+
+/* CATEGORIES */
+#categories {
+  padding: 40px;
+  text-align: center;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.categories div {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.categories div:hover {
+  transform: translateY(-5px);
+}
+
+/* PRODUCTS */
+#products {
+  padding: 40px;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.product {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 230px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 100%;
+}
+
+.product h3 {
+  margin: 10px;
+}
+
+.product p {
+  margin: 0 10px;
+  color: green;
+  font-weight: bold;
+}
+
+.product button {
+  margin: 10px;
+  padding: 10px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  width: 90%;
+}
+
+.product button:hover {
+  background: #16a34a;
+}
+
+/* CONTACT */
+#contact {
+  padding: 40px;
+  text-align: center;
+  background: #f1f5f9;
+}
+
+input, textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 320px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
